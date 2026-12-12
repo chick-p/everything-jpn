@@ -12,7 +12,6 @@
     "fix:eslint": "pnpm run lint:eslint --fix"
   },
   "dependencies": {
-    "@hono/cloudflare-workers": "^1.0.1",
     "hono": "^4.13.23"
   },
   "devDependencies": {
