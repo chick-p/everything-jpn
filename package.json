@@ -1,21 +1,24 @@
 {
   "name": "everything-jpn",
   "packageManager": "pnpm@11.9.0",
+  "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy --minify",
+    "dev": "cf dev",
+    "deploy": "cf deploy",
     "lint": "run-p lint:*",
     "lint:prettier": "prettier --check .",
     "lint:eslint": "eslint \"./src/**/*.ts\" \"./public/static/js/**/*.js\"",
     "fix": "run-s fix:*",
     "fix:prettier": "prettier -w .",
-    "fix:eslint": "pnpm run lint:eslint --fix"
+    "fix:eslint": "pnpm run lint:eslint --fix",
+    "build": "cf build",
+    "cf-typegen": "cf workers types"
   },
   "dependencies": {
     "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261207.1",
+    "@cloudflare/vite-plugin": "^2.0.3",
     "@eslint/js": "^10.0.1",
     "cf": "^1.1.0",
     "eslint": "^10.16.0",
@@ -24,6 +27,6 @@
     "npm-run-all2": "^9.1.0",
     "prettier": "^3.10.1",
     "typescript-eslint": "^8.75.0",
-    "wrangler": "^4.168.0"
+    "vite": "^8.4.2"
   }
 }

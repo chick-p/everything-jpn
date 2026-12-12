@@ -1,6 +1,0 @@
-name = "everything-jpn"
-main = "src/index.ts"
-compatibility_date = "2025-01-12"
-
-[assets]
-directory = "./public"
