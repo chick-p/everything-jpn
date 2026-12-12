@@ -16,6 +16,7 @@ pnpm run dev
 ## Deployment
 
 ```bash
+pnpm exec cf auth login
 pnpm run deploy
 ```
 

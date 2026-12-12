@@ -1,11 +1,8 @@
 import { Hono } from "hono";
-import { serveStatic } from "@hono/cloudflare-workers";
-import manifest from "__STATIC_CONTENT_MANIFEST";
 import { paintSvg } from "./svg";
 import { Home } from "./home";
 
 const app = new Hono();
-app.get("/static/*", serveStatic({ root: "./", manifest }));
 
 const appName = "everything-jpn";
 
